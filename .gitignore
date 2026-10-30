@@ -1,0 +1,8 @@
+.preview/
+*.log
+marker.txt
+code-executed.txt
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
